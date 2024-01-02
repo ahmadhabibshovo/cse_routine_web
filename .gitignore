@@ -47,3 +47,5 @@ app.*.map.json
 /windows
 /macos
 /linux
+config.bat
+node_modules
